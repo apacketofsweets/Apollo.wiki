@@ -2,7 +2,7 @@
 * **client <id>** - Connect to a remote client
 * **destroy** - Remove Apollo from all client systems
 * **execute <command>** - Execute a command on a client
-* **help ** - Displays this lovely table
+* **help** - Displays this lovely table
 * **kill** - Kill the client connection 
 * **list** - List all connected clients
 * **quit** - Exit the server and keep all clients alive
