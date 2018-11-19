@@ -10,7 +10,11 @@
 * **survey ** - Run a system survey
 
 ## Supported Linux/Unix commands: 
-cat, ls, pwd, unzip, wget
+* cat
+* ls
+* pwd
+* unzip
+* wget
 
 ## Start server on custom port:
 To start Apollo server on a custom port (Default is 34463) add the `-p <port no>` syntax when starting the server. 
