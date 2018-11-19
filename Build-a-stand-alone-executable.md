@@ -2,7 +2,7 @@ The IP/domain and listening port of your the Apollo client server will need to b
 
 On Linux you will need Python 2.x, PyInstaller, and pycrypto, then run something like the below command to generate a dist/ folder that contains a stand-alone ELF executable:
 
-`pyinstaller2 --onefile basicRAT_client.py `
+`$ pyinstaller2 --onefile basicRAT_client.py `
 
 On Windows you will need Python 2.x, PyInstaller, pycrypto, pywin32, and pefile, then run something like the below command to generate a dist/ folder that contains a stand-alone portable executable:
 
