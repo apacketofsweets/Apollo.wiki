@@ -7,7 +7,7 @@
 * **list** - List all connected clients
 * **quit** - Exit the server and keep all clients alive
 * **scan <ip>** - Scan top 25 TCP ports on a single host
-* **survey ** - Run a system survey
+* **survey** - Run a system survey
 
 ## Supported Linux/Unix commands: 
 * cat
