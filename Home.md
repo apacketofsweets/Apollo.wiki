@@ -12,6 +12,9 @@ Apollo is a cross-platform (Windows, Linux, FreeBSD & MacOS) Remote Access Tool 
  * Perform basic port scanning from remote client
  * Clients attempt reconnection if connection to C&C is lost
 
+## Wiki
+* [Build a stand-alone executable](https://github.com/apacketofsweets/Apollo/wiki/Build-a-stand-alone-executable)
+
 ## Disclaimer
 This tool was written for education purposes. My main goal was to achieve a better understanding of Python. 
 
